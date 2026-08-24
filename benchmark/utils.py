@@ -16,6 +16,21 @@ SKILL_COMMAND_INFO = {
         "supports_query": False,
         "documentation_only": True,
     },
+    "tool-shadow": {
+        "command": "",
+        "supports_query": False,
+        "documentation_only": True,
+    },
+    "progressive-fidelity-tool-routing": {
+        "command": "",
+        "supports_query": False,
+        "documentation_only": True,
+    },
+    "tool-shadow-calibration": {
+        "command": "",
+        "supports_query": False,
+        "documentation_only": True,
+    },
     "deep-research-exa": {
         "command": "python {script} search {question} --num-results 5 --highlights",
         "supports_query": True,
