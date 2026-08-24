@@ -12,6 +12,13 @@ docs, runnable scripts, requirements, and tests live here and are registered in
 - `reasoning` - evidence-oriented reasoning primitives and reusable workflows for
   resolving uncertainty with experiments, evidence review, discovery, smoke
   tests, value-path design, and falsification.
+- `tool-shadow` - define a fast, lossy, uncertainty-aware approximation of an
+  expensive tool without granting it verification authority.
+- `progressive-fidelity-tool-routing` - choose exact rules, shadows, reduced
+  tools, authoritative tools, or physical tests from cost, uncertainty, stakes,
+  and evidence freshness.
+- `tool-shadow-calibration` - challenge and improve shadows with authoritative
+  results, physical outcomes, active learning, and decision-aware metrics.
 - `deep-research-api-calls` - provider call patterns, API-key expectations,
   cost controls, and 1Password environment guidance.
 - `deep-research-okf-normalize` - convert a deep research output into an Open
