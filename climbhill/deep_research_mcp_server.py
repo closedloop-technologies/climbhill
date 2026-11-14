@@ -25,11 +25,17 @@ async def deep_research(
     question: str,
     providers: List[str],
     max_concurrency: Optional[int] = None,
+    execution_ref: Optional[Dict[str, Any]] = None,
+    lineage: Optional[List[Dict[str, Any]]] = None,
+    input_bundle: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     return await create_service().deep_research(
         question=question,
         providers=providers,
         max_concurrency=max_concurrency,
+        execution_ref=execution_ref,
+        lineage=lineage,
+        input_bundle=input_bundle,
     )
 
 
@@ -59,6 +65,9 @@ def build_fastmcp_server() -> Any:
         question: str,
         providers: List[str],
         max_concurrency: Optional[int] = None,
+        execution_ref: Optional[Dict[str, Any]] = None,
+        lineage: Optional[List[Dict[str, Any]]] = None,
+        input_bundle: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
         """Run selected deep research providers and write OKF artifacts."""
         service = create_service()
@@ -66,6 +75,9 @@ def build_fastmcp_server() -> Any:
             question=question,
             providers=providers,
             max_concurrency=max_concurrency,
+            execution_ref=execution_ref,
+            lineage=lineage,
+            input_bundle=input_bundle,
             event_callback=lambda event: forward_event_to_context(ctx, event),
         )
 

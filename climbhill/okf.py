@@ -126,7 +126,7 @@ def write_provider_okf_bundle(
         ),
     )
     (bundle_dir / "index.md").write_text(
-        "# Provider OKF Bundle\n\n"
+        '---\nokf_version: "0.2"\n---\n\n# Provider OKF Bundle\n\n'
         f"* Provider: `{provider_id}`\n"
         f"* Question: {question}\n"
         f"* Raw Provider Output: `{relative_raw_path}`\n"
@@ -215,7 +215,7 @@ def write_aggregate_okf_bundle(
         "\n".join(method_lines),
     )
     (bundle_dir / "index.md").write_text(
-        "# Aggregate OKF Bundle\n\n"
+        '---\nokf_version: "0.2"\n---\n\n# Aggregate OKF Bundle\n\n'
         f"* Question: {question}\n"
         "* [Report](report.md)\n"
         "* [Findings](findings.md)\n"
