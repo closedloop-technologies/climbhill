@@ -46,7 +46,6 @@ def run_deep_research(
                 }
             ],
             reasoning=reasoning,
-            extra_headers={"OpenAI-Beta": "assistants=v2"},
         )
     except APIStatusError as exc:
         print(f"Deep Research request failed ({exc.status_code}): {exc.message}", file=sys.stderr)
