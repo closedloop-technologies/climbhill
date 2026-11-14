@@ -6,6 +6,13 @@ ClimbHill is a local-first controlled optimizer for Git repositories. It helps a
 human and coding agents determine what to improve next, gather evidence when the
 answer is unclear, and change only the surfaces they are authorized to change.
 
+## Research bundle ownership
+
+Toolshed owns provider execution and durable OKF bundle versions. ClimbHill keeps
+research orchestration, normalization and recursive experiment records. Existing
+research callers have a [storage migration path](docs/research-storage-migration.md)
+and retain their local output fields while adopting pinned Toolshed receipts.
+
 ## Core Model
 
 The recursive engine has four concepts:
