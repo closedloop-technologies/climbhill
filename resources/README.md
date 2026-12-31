@@ -24,6 +24,10 @@ Resources should not silently become trusted. Each added resource should include
 - `user-guidance/` - user-provided instructions and constraints
 - `postmortems/` - failures, lessons, and follow-up actions
 
+## Recent prior-art notes
+
+- [Ornith-1.5: comparison and lessons for ClimbHill](prior-art/2026-09-05-ornith-1-5.md) — adaptive curricula, independent evaluation, and a proposed matched-budget experiment.
+
 ## Trust Levels
 
 - `primary` - official docs, source code, direct user instruction, or first-party evidence
